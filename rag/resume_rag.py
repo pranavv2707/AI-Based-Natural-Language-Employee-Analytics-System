@@ -17,7 +17,7 @@ CHROMA_DIR = "rag/chroma_store/resumes"
 #groq llm
 def build_llm():
     return ChatGroq(
-        model="llama-3.3-70b-versatile",
+        model="llama-3.1-8b-instant",
         api_key=os.getenv("GROQ_API_KEY"),
         temperature=0.1,
     )

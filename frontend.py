@@ -11,7 +11,7 @@ st.title("RAG enabled Employee Manager")
 
 def api_call(method, path, **kwargs): #if extra responses are given kwargs is like <Object> obj
     try:
-        resp = requests.request(method, f"{API}{path}", timeout=60, **kwargs) #wait only uptil 15 seconds max
+        resp = requests.request(method, f"{API}{path}", timeout=60, **kwargs) #wait only uptil 60 seconds max
         resp.raise_for_status()
         return resp, None
     except requests.exceptions.ConnectionError:
